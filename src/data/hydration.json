@@ -1,0 +1,15 @@
+{
+  "$schema": "./schema.md#hydration",
+  "items": [
+    { "a": "fire", "b": "thunder", "direction": "burst-dps", "flavor": "火爆闪电：连环爆破" },
+    { "a": "fire", "b": "poison", "direction": "burst-dps", "flavor": "毒焰燎原" },
+    { "a": "water", "b": "thunder", "direction": "chain-control", "flavor": "感电连锁" },
+    { "a": "water", "b": "poison", "direction": "chain-control", "flavor": "腐蚀沼泽" },
+    { "a": "fire", "b": "water", "direction": "special", "flavor": "蒸汽爆裂" },
+    { "a": "thunder", "b": "poison", "direction": "aura-support", "flavor": "带电孢子" },
+    { "a": "fire", "b": "physical", "direction": "burst-dps", "flavor": "熔岩冲击" },
+    { "a": "water", "b": "physical", "direction": "chain-control", "flavor": "泥沼禁锢" },
+    { "a": "thunder", "b": "physical", "direction": "chain-control", "flavor": "地震波" },
+    { "a": "poison", "b": "physical", "direction": "aura-support", "flavor": "枯萎之根" }
+  ]
+}

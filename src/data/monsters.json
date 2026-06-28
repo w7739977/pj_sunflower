@@ -1,0 +1,15 @@
+{
+  "$schema": "./schema.md#monsters",
+  "items": [
+    { "id": "m.spore",      "name": "孢子",       "baseHp": 28,   "speed": 55, "resist": { "physical": 0 },                                "bounty": 5,   "emoji": "🟤" },
+    { "id": "m.beetle",     "name": "甲虫",       "baseHp": 70,   "speed": 42, "resist": { "physical": 0.2 },                            "bounty": 10,  "emoji": "🪲" },
+    { "id": "m.wasp",       "name": "黄蜂",       "baseHp": 50,   "speed": 85, "resist": { "thunder": 0.3 },                             "bounty": 12,  "emoji": "🐝" },
+    { "id": "m.brute",      "name": "巨兽",       "baseHp": 220,  "speed": 30, "resist": { "physical": 0.4, "fire": 0.2 },              "bounty": 25,  "emoji": "🦏" },
+    { "id": "m.shroom",     "name": "蘑菇怪",     "baseHp": 110,  "speed": 38, "resist": { "poison": 0.5, "water": 0.2 },               "bounty": 18,  "emoji": "🍄" },
+    { "id": "m.flame",      "name": "焰灵",       "baseHp": 95,   "speed": 65, "resist": { "fire": 0.6, "water": -0.5 },                "bounty": 16,  "emoji": "🔥" },
+    { "id": "m.golem",      "name": "石巨人",     "baseHp": 480,  "speed": 28, "resist": { "physical": 0.5, "fire": 0.3, "thunder": 0.2 }, "bounty": 60,  "emoji": "🗿" },
+    { "id": "m.elite.wasp",  "name": "蜂后",       "baseHp": 700,  "speed": 50, "resist": { "physical": 0.3, "thunder": 0.2 },          "bounty": 100, "emoji": "👑" },
+    { "id": "m.boss.bloom",  "name": "花期领主",   "baseHp": 1000, "speed": 25, "resist": { "physical": 0.3, "fire": 0.2, "water": 0.2, "thunder": 0.2, "poison": 0.2 }, "bounty": 200, "emoji": "🌸" },
+    { "id": "m.boss.thorn",  "name": "荆棘之王",   "baseHp": 2400, "speed": 22, "resist": { "physical": 0.4, "fire": 0.3, "water": 0.3, "thunder": 0.3, "poison": 0.3 }, "bounty": 500, "emoji": "🐉" }
+  ]
+}

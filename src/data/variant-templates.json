@@ -1,0 +1,13 @@
+{
+  "$schema": "./schema.md#variant-templates",
+  "items": [
+    { "id": "vt.burst-fire",      "direction": "burst-dps",     "primaryElement": "fire",     "role": "dps",     "rarity": "legendary", "power": 220, "range": 3, "cooldownMs": 500,  "emoji": "🔥", "displayName": "焚天烈焰" },
+    { "id": "vt.burst-thunder",   "direction": "burst-dps",     "primaryElement": "thunder",  "role": "dps",     "rarity": "legendary", "power": 240, "range": 4, "cooldownMs": 400,  "emoji": "⚡", "displayName": "雷霆万钧" },
+    { "id": "vt.chain-thunder",   "direction": "chain-control", "primaryElement": "thunder",  "role": "control", "rarity": "epic",      "power": 160, "range": 4, "cooldownMs": 700,  "emoji": "🌐", "displayName": "电网织者" },
+    { "id": "vt.chain-water",     "direction": "chain-control", "primaryElement": "water",    "role": "control", "rarity": "epic",      "power": 140, "range": 3, "cooldownMs": 800,  "emoji": "❄️", "displayName": "霜冻深渊" },
+    { "id": "vt.aura-poison",     "direction": "aura-support",  "primaryElement": "poison",   "role": "support", "rarity": "epic",      "power": 110, "range": 3, "cooldownMs": 1000, "emoji": "☣️", "displayName": "腐毒之环" },
+    { "id": "vt.aura-physical",   "direction": "aura-support",  "primaryElement": "physical", "role": "support", "rarity": "epic",      "power": 130, "range": 2, "cooldownMs": 900,  "emoji": "🌳", "displayName": "古树守护" },
+    { "id": "vt.special-steam",   "direction": "special",       "primaryElement": "water",    "role": "dps",     "rarity": "legendary", "power": 260, "range": 3, "cooldownMs": 600,  "emoji": "💨", "displayName": "蒸汽爆裂" },
+    { "id": "vt.special-inferno", "direction": "special",       "primaryElement": "fire",     "role": "dps",     "rarity": "legendary", "power": 280, "range": 4, "cooldownMs": 550,  "emoji": "🌋", "displayName": "炼狱核心" }
+  ]
+}

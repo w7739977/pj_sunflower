@@ -1,0 +1,5 @@
+packages:
+  # 预留 monorepo：未来可拆分为 packages/core、packages/cocos-shell 等
+  - '.'
+allowBuilds:
+  esbuild: false

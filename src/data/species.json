@@ -1,0 +1,17 @@
+{
+  "$schema": "./schema.md#species",
+  "items": [
+    { "id": "sp.fire Pepper",      "name": "火爆椒",     "element": "fire",     "role": "dps",     "baseRarity": "common", "basePower": 30, "baseRange": 3, "baseCooldownMs": 800,  "emoji": "🌶️" },
+    { "id": "sp.lava Rose",        "name": "熔岩玫瑰",   "element": "fire",     "role": "dps",     "baseRarity": "common", "basePower": 46, "baseRange": 2, "baseCooldownMs": 1400, "emoji": "🌹" },
+    { "id": "sp.aqua Lotus",       "name": "水莲",       "element": "water",    "role": "control", "baseRarity": "common", "basePower": 18, "baseRange": 2, "baseCooldownMs": 1200, "emoji": "🪷" },
+    { "id": "sp.frost Moss",       "name": "寒冰藓",     "element": "water",    "role": "control", "baseRarity": "common", "basePower": 14, "baseRange": 3, "baseCooldownMs": 1000, "emoji": "❄️" },
+    { "id": "sp.thunder Cactus",   "name": "电仙人掌",   "element": "thunder",  "role": "dps",     "baseRarity": "common", "basePower": 26, "baseRange": 4, "baseCooldownMs": 600,  "emoji": "🌵" },
+    { "id": "sp.drum Mushroom",    "name": "雷鼓菇",     "element": "thunder",  "role": "dps",     "baseRarity": "common", "basePower": 18, "baseRange": 3, "baseCooldownMs": 350,  "emoji": "🥁" },
+    { "id": "sp.poison Mushroom",  "name": "毒蘑菇",     "element": "poison",   "role": "support", "baseRarity": "common", "basePower": 12, "baseRange": 2, "baseCooldownMs": 1500, "emoji": "🍄" },
+    { "id": "sp.rot Vine",         "name": "腐殖藤",     "element": "poison",   "role": "control", "baseRarity": "common", "basePower": 16, "baseRange": 2, "baseCooldownMs": 1100, "emoji": "🍂" },
+    { "id": "sp.rock Vine",        "name": "岩藤",       "element": "physical", "role": "control", "baseRarity": "common", "basePower": 22, "baseRange": 1, "baseCooldownMs": 1000, "emoji": "🌱" },
+    { "id": "sp.sun Daisy",        "name": "太阳花",     "element": "physical", "role": "support", "baseRarity": "common", "basePower": 8,  "baseRange": 3, "baseCooldownMs": 2000, "emoji": "🌻" },
+    { "id": "sp.moon Blossom",     "name": "月光葵",     "element": "water",    "role": "dps",     "baseRarity": "rare",   "basePower": 28, "baseRange": 3, "baseCooldownMs": 900,  "emoji": "🌼" },
+    { "id": "sp.ember Sun",        "name": "焰心向日葵", "element": "fire",     "role": "support", "baseRarity": "rare",   "basePower": 10, "baseRange": 4, "baseCooldownMs": 1800, "emoji": "🌞" }
+  ]
+}
